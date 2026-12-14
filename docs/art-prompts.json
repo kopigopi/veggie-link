@@ -1,0 +1,12 @@
+{
+  "assets": [
+    "Draw eight smiling characters in two rows of four on a transparent background. Place strawberry, apple, orange and lemon above grapes, carrot, broccoli and eggplant. Use soft shading, warm outlines and rosy cheeks. Leave clear space around each silhouette.",
+    "Draw a four-by-four grid of smiling characters on a transparent background. Arrange banana, watermelon, pear and peach in the first row, pineapple, cherries, blueberry and kiwi in the second, corn, pumpkin, tomato and cucumber in the third, and cabbage, mushroom, bell pepper and radish in the fourth. Keep each silhouette distinct at small sizes.",
+    "Group a strawberry, a tall carrot and an apple from left to right. Give them smiling faces and waving arms. Add leaves at their feet and two coral hearts above them. Leave a transparent margin around the group."
+  ],
+  "files": [
+    "docs/art/atlas.png",
+    "docs/art/atlas-additional.png",
+    "docs/art/friends.png"
+  ]
+}

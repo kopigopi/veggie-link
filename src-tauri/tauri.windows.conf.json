@@ -1,0 +1,7 @@
+{
+  "productName": "Veggie Link",
+  "bundle": { "shortDescription": "Offline fruit and vegetable tile-link puzzle" },
+  "app": {
+    "windows": [{ "title": "Veggie Link", "width": 1200, "height": 760, "minWidth": 320, "minHeight": 320, "resizable": true, "center": true, "visible": false, "backgroundColor": "#fff9eb" }]
+  }
+}

@@ -1,0 +1,1 @@
+{"android-match-haptics":{"identifier":"android-match-haptics","description":"System confirmation feedback after a successful pair match","local":true,"windows":["main"],"permissions":["allow-match-haptic"],"platforms":["android"]},"default":{"identifier":"default","description":"Minimal local game permissions","local":true,"windows":["main"],"permissions":["core:default"]}}
